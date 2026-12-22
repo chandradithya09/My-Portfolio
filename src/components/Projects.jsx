@@ -7,7 +7,7 @@ const projects = [
     icon: Shield,
     title: 'AI Driven Cybersecurity Threat Detection in Cloud Environments',
     description:
-      'AI-powered system that detects and prevents cloud-based cyber threats in real time using ML and anomaly detection.',
+      'An AI-powered cybersecurity system designed to detect, analyze, and prevent cloud-based cyber threats using Machine Learning, anomaly detection, and real-time monitoring techniques.',
     tech: ['Python', 'Machine Learning', 'Cyber Security', 'TensorFlow', 'AWS/Azure'],
     features: [
       'Real-time threat detection and monitoring using AI and ML algorithms',
@@ -20,7 +20,7 @@ const projects = [
     icon: MessageSquare,
     title: 'Real-time Chat Application',
     description:
-      'Real-time chat app with instant messaging, user authentication, and a modern, responsive interface across devices.',
+      'A dynamic and responsive real-time chat application featuring instant messaging, user authentication, and a modern, vibrant user interface. Designed for seamless communication across devices.',
     tech: ['React', 'Node.js', 'Socket.io', 'Tailwind CSS', 'Vercel'],
     features: [
       'Instant real-time messaging',
@@ -33,7 +33,7 @@ const projects = [
     icon: WalletCards,
     title: 'Smart Expense Tracker',
     description:
-      'Expense management app to record, organize, and review spending through a clean, focused dashboard.',
+      'A practical expense management application that helps users record, organize, and review their spending through a clean and focused dashboard.',
     tech: ['React', 'JavaScript', 'Tailwind CSS', 'Vercel'],
     features: [
       'Track daily expenses with clear categories and details',
